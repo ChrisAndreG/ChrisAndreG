@@ -35,6 +35,8 @@
 ☁️ Cloud & DevOps: ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-2da44e?style=flat-square) ![AWS](https://img.shields.io/badge/AWS-2da44e?style=flat-square) ![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-2da44e?style=flat-square)
 
 ---
+## Certtifications & Digital Badges
+
 
 ## Course Portfolio
 
